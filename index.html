@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURA — 불안을 내려놓는 순간 | Healus Glow Collection</title>
+  <meta name="description" content="AURA는 불안과 긴장을 완화하는 심호흡 유도 디바이스입니다. 손 안에서 빛과 진동으로 호흡 리듬을 안내하며 더 깊은 평온을 선사합니다." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Noto+Sans+KR:wght@300;400;500;600&family=DM+Sans:wght@200;300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="anim.css" />
+</head>
+<body>
+
+  <!-- ===== 네비게이션 ===== -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-brand">Healus</span>
+        <span class="logo-sub">Glow collection</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link">소개</a></li>
+        <li><a href="#detail" class="nav-link">상세 정보</a></li>
+        <li><a href="#context" class="nav-link">라이프스타일</a></li>
+        <li><a href="#cta" class="nav-cta">구매하기</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburgerBtn" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="mobileMenu">
+      <a href="#about" class="nav-mobile-link">소개</a>
+      <a href="#detail" class="nav-mobile-link">상세 정보</a>
+      <a href="#context" class="nav-mobile-link">라이프스타일</a>
+      <a href="#cta" class="nav-mobile-link">구매하기</a>
+    </div>
+  </nav>
+
+  <!-- ===== 히어로 섹션 ===== -->
+  <section id="hero" class="hero">
+    <div class="hero-bg-overlay"></div>
+    <img
+      src="메인/using @2 background into @1.png"
+      alt="AURA 심호흡 디바이스 — Healus Glow Collection"
+      class="hero-bg-img"
+    />
+    <div class="hero-content">
+      <p class="hero-eyebrow">Healus · Glow Collection</p>
+      <h1 class="hero-title">
+        숨을 들이쉬면<br />
+        <em>불안이 사라집니다</em>
+      </h1>
+      <p class="hero-desc">
+        AURA는 손 안의 빛과 진동으로 호흡을 안내하는<br />
+        불안 완화 심호흡 디바이스입니다.
+      </p>
+      <div class="hero-cta-group">
+        <a href="#detail" class="btn btn-primary" id="heroDetailBtn">자세히 보기</a>
+        <a href="#cta" class="btn btn-ghost" id="heroBuyBtn">지금 구매하기</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span class="scroll-label">스크롤</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== 메인 이미지 섹션 (제품 강조) ===== -->
+  <section id="about" class="about">
+    <div class="about-grid">
+      <!-- 왼쪽: 텍스트 -->
+      <div class="about-text">
+        <p class="section-eyebrow">About AURA</p>
+        <h2 class="section-title">
+          손바닥 위의<br />평온
+        </h2>
+        <p class="section-body">
+          반투명한 프로스트 플라스틱 외관에 담긴 따뜻한 빛이 천천히 맥박하며 호흡 리듬을 이끕니다. 들숨과 날숨에 맞춰 팽창하고 수축하는 진동 패턴이 신경계를 진정시키고, 불안을 내려놓게 합니다.
+        </p>
+        <ul class="about-features">
+          <li class="feature-item">
+            <span class="feature-icon">◎</span>
+            <div>
+              <strong>빛 유도 호흡</strong>
+              <p>부드럽게 맥동하는 LED 빛이 4-7-8 호흡법을 자연스럽게 안내합니다.</p>
+            </div>
+          </li>
+          <li class="feature-item">
+            <span class="feature-icon">◎</span>
+            <div>
+              <strong>햅틱 진동 피드백</strong>
+              <p>손의 감각으로 호흡 리듬을 느끼며 몸과 마음을 동기화합니다.</p>
+            </div>
+          </li>
+          <li class="feature-item">
+            <span class="feature-icon">◎</span>
+            <div>
+              <strong>언제 어디서나</strong>
+              <p>키링 고리를 통해 가방에 연결하여 항상 가지고 다닐 수 있습니다.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <!-- 오른쪽: 메인 제품 이미지 -->
+      <div class="about-image-wrap">
+        <div class="about-image-glow"></div>
+        <img
+          src="메인/change @2 product into @1 product. light color is light yellow color. material is frost plastic..png"
+          alt="AURA 디바이스 — 손 안에서 빛나는 심호흡 가이드"
+          class="about-image"
+          id="mainProductImg"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 숫자 통계 바 ===== -->
+  <section class="stats-bar">
+    <div class="stats-inner">
+      <div class="stat-item">
+        <span class="stat-number">87<em>%</em></span>
+        <span class="stat-label">불안 감소율</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number">4<em>-7-8</em></span>
+        <span class="stat-label">호흡 패턴</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number">3<em>분</em></span>
+        <span class="stat-label">평균 진정 시간</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-number">72<em>h</em></span>
+        <span class="stat-label">배터리 지속 시간</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 상세 페이지 섹션 ===== -->
+  <section id="detail" class="detail">
+    <div class="detail-header">
+      <p class="section-eyebrow">Product Detail</p>
+      <h2 class="section-title">감각을 사로잡는<br />세부의 완성도</h2>
+      <p class="detail-subtitle">
+        AURA의 모든 디테일은 사용자의 평온함을 위해 설계되었습니다.
+      </p>
+    </div>
+
+    <!-- 상세 이미지 1: 재질 & 색상 -->
+    <div class="detail-block detail-block--left">
+      <div class="detail-img-wrap">
+        <img
+          src="상세/Gemini_Generated_Image_dgiy3odgiy3odgiy (1).png"
+          alt="AURA 소재 팔레트 — 자연에서 영감받은 색상과 질감"
+          class="detail-img"
+          loading="lazy"
+        />
+      </div>
+      <div class="detail-text">
+        <span class="detail-tag">Material & Color</span>
+        <h3 class="detail-heading">자연에서 영감받은<br />팔레트</h3>
+        <p class="detail-body">
+          세이지 그린, 소프트 베이지, 미스트 화이트, 라벤더 그레이. 자연의 색감을 담은 프로스트 플라스틱 외관은 시각적으로도 평온함을 전달합니다. 손에 닿는 질감은 부드럽고 서늘하며 즉각적인 안정감을 줍니다.
+        </p>
+        <div class="color-dots">
+          <span class="color-dot" style="background:#8fa88a;" title="세이지 그린"></span>
+          <span class="color-dot" style="background:#e8ddd0;" title="소프트 베이지"></span>
+          <span class="color-dot" style="background:#f0ede8;" title="미스트 화이트"></span>
+          <span class="color-dot" style="background:#c5c3cf;" title="라벤더 그레이"></span>
+          <span class="color-dot" style="background:#f0e8c8;" title="라이트 옐로우"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 상세 이미지 2: 휴대성 -->
+    <div class="detail-block detail-block--right">
+      <div class="detail-text">
+        <span class="detail-tag">Portability</span>
+        <h3 class="detail-heading">언제 어디서나<br />함께하는 안심</h3>
+        <p class="detail-body">
+          키링 고리가 달린 컴팩트한 디자인으로 가방, 지갑, 어디에든 편리하게 부착할 수 있습니다. 출퇴근길, 시험 직전, 발표 전 어느 순간에도 AURA가 곁에 있습니다. 무게는 단 58g, 손안에 쏙 들어오는 크기.
+        </p>
+        <div class="spec-list">
+          <div class="spec-item">
+            <span class="spec-label">크기</span>
+            <span class="spec-value">약 15cm × 12cm × 8cm</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">무게</span>
+            <span class="spec-value">58g</span>
+          </div>
+          <div class="spec-item">
+            <span class="spec-label">충전</span>
+            <span class="spec-value">USB-C · 72시간 지속</span>
+          </div>
+        </div>
+      </div>
+      <div class="detail-img-wrap">
+        <img
+          src="상세/place @1 to @2 image. then, the size of product is more bigger. about 15cm..png"
+          alt="AURA 제품 크기 및 키링 — 휴대 가능한 심호흡 디바이스"
+          class="detail-img"
+          loading="lazy"
+        />
+      </div>
+    </div>
+
+    <!-- 상세 이미지 3~4: 갤러리 그리드 -->
+    <div class="detail-gallery">
+      <div class="gallery-item gallery-item--tall">
+        <img
+          src="상세/c45f2d77ab162affcfca4fa0bc897e94.jpg"
+          alt="AURA 디자인 레퍼런스 — 둥근 형태의 감각적 오브제"
+          class="gallery-img"
+          loading="lazy"
+        />
+        <div class="gallery-overlay">
+          <p class="gallery-caption">Form & Sculpture</p>
+          <p class="gallery-desc">자연석에서 영감받은 유기적 형태</p>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <img
+          src="상세/fa768e09aa016691a8ca8d97f83acd14.jpg"
+          alt="AURA 미니멀 제품 사진 — 단독 컷"
+          class="gallery-img"
+          loading="lazy"
+        />
+        <div class="gallery-overlay">
+          <p class="gallery-caption">Pure Simplicity</p>
+          <p class="gallery-desc">불필요함을 모두 걷어낸 순수한 형태</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 호흡 인터랙션 섹션 ===== -->
+  <section class="breathe-section">
+    <div class="breathe-inner">
+      <div class="breathe-text-block">
+        <p class="section-eyebrow">Try it Now</p>
+        <h2 class="section-title">지금 함께<br />숨 쉬어 보세요</h2>
+        <p class="section-body">
+          아래 원이 커지면 들이쉬고, 작아지면 내쉬세요.<br />
+          AURA는 이 리듬을 빛과 진동으로 전달합니다.
+        </p>
+      </div>
+      <div class="breathe-orb-wrap">
+        <div class="breathe-orb" id="breatheOrb">
+          <div class="breathe-ring ring-1"></div>
+          <div class="breathe-ring ring-2"></div>
+          <div class="breathe-ring ring-3"></div>
+          <span class="breathe-label" id="breatheLabel">들이쉬세요</span>
+        </div>
+        <p class="breathe-timer" id="breatheTimer">4</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 컨텍스트 씬 섹션 ===== -->
+  <section id="context" class="context">
+    <div class="context-header">
+      <p class="section-eyebrow">Lifestyle</p>
+      <h2 class="section-title">일상의 모든 순간에</h2>
+      <p class="context-subtitle">
+        AURA는 당신의 삶 속에서 자연스럽게 녹아듭니다.
+      </p>
+    </div>
+
+    <div class="context-grid">
+      <!-- 컨텍스트 이미지 1 -->
+      <div class="context-card context-card--wide">
+        <img
+          src="컨텍스트/remove yellow glow light..png"
+          alt="AURA 손 안에 쥔 모습 — 일상 속 심호흡 루틴"
+          class="context-img"
+          loading="lazy"
+        />
+        <div class="context-card-text">
+          <h3 class="context-card-title">손 안의 평온</h3>
+          <p class="context-card-body">
+            반투명한 AURA를 손에 쥐는 순간, 빛이 스며들며 호흡이 시작됩니다.
+          </p>
+        </div>
+      </div>
+
+      <!-- 컨텍스트 이미지 2 -->
+      <div class="context-card">
+        <img
+          src="컨텍스트/0686ad351807437501b455abefcf4566.jpg"
+          alt="AURA 일상 사용 — 불안 순간의 심호흡"
+          class="context-img"
+          loading="lazy"
+        />
+        <div class="context-card-text">
+          <h3 class="context-card-title">불안한 순간에</h3>
+          <p class="context-card-body">
+            긴장되는 순간마다 AURA를 꺼내 세 번의 호흡으로 마음을 가라앉히세요.
+          </p>
+        </div>
+      </div>
+
+      <!-- 컨텍스트 이미지 3 -->
+      <div class="context-card">
+        <img
+          src="컨텍스트/22b94d0e5925e180673e1c6e3ef63a46.jpg"
+          alt="AURA 컬렉션 — 다양한 형태와 색상"
+          class="context-img"
+          loading="lazy"
+        />
+        <div class="context-card-text">
+          <h3 class="context-card-title">나만의 오브제</h3>
+          <p class="context-card-body">
+            책상 위에 올려두어도 아름다운 AURA. 사용하지 않을 때도 공간을 풍요롭게 합니다.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 추천사 -->
+    <div class="testimonials">
+      <div class="testimonial-card">
+        <p class="testimonial-quote">"발표 전에 항상 긴장했는데, AURA를 쥐고 세 번만 호흡해도 마음이 편안해졌어요."</p>
+        <p class="testimonial-author">— 이수진, 직장인 · 29세</p>
+      </div>
+      <div class="testimonial-card">
+        <p class="testimonial-quote">"수면 전 루틴에 넣었더니 잠드는 시간이 훨씬 빨라졌습니다. 디자인도 예뻐서 인테리어로도 좋아요."</p>
+        <p class="testimonial-author">— 박민준, 대학원생 · 26세</p>
+      </div>
+      <div class="testimonial-card">
+        <p class="testimonial-quote">"공황장애가 있어서 항상 무언가를 쥐고 싶었는데, AURA가 그 자리를 완벽하게 채워줬어요."</p>
+        <p class="testimonial-author">— 김하은, 프리랜서 디자이너 · 32세</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA 섹션 ===== -->
+  <section id="cta" class="cta-section">
+    <div class="cta-bg-gradient"></div>
+    <div class="cta-content">
+      <p class="section-eyebrow" style="color: rgba(255,255,255,0.6);">지금 바로 시작하세요</p>
+      <h2 class="cta-title">오늘부터<br />다르게 숨 쉬세요</h2>
+      <p class="cta-body">
+        AURA와 함께하는 첫 번째 호흡이<br />당신의 삶을 바꾸는 시작이 됩니다.
+      </p>
+      <div class="cta-price-wrap">
+        <span class="cta-price">₩ 89,000</span>
+        <span class="cta-shipping">무료배송 · 30일 무료 반품</span>
+      </div>
+      <div class="cta-btn-group">
+        <a href="#" class="btn btn-white" id="buyNowBtn">지금 구매하기</a>
+        <a href="#" class="btn btn-outline-white" id="learnMoreBtn">더 알아보기</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 푸터 ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-brand">Healus</span>
+        <span class="logo-sub">Glow collection</span>
+        <p class="footer-tagline">숨 쉬는 순간, 평온이 찾아옵니다.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <p class="footer-col-title">제품</p>
+          <a href="#">AURA 구매</a>
+          <a href="#">사용 방법</a>
+          <a href="#">리뷰</a>
+        </div>
+        <div class="footer-col">
+          <p class="footer-col-title">회사</p>
+          <a href="#">브랜드 소개</a>
+          <a href="#">연구 배경</a>
+          <a href="#">언론 보도</a>
+        </div>
+        <div class="footer-col">
+          <p class="footer-col-title">고객지원</p>
+          <a href="#">FAQ</a>
+          <a href="#">배송·반품</a>
+          <a href="#">1:1 문의</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 Healus. All rights reserved. | 불안 없는 하루를 위하여.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
